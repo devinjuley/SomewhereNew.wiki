@@ -13,7 +13,6 @@
 | ----------- | --------- | ------- |
 | id | int | not null, primary key |
 | userId | int | not null, foreign key |
-| address | string | not null |
 | city | string | not null |
 | state | string | not null|
 | country | string | not null|
