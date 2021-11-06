@@ -19,7 +19,6 @@
 |title | string | not null |
 |details | string | not null |
 |aboutThisPace | text | not null |
-| name | string | not null|
 | price | string | not null|
 
 `userId` references the `Users` table.
