@@ -16,6 +16,9 @@
 | city | string | not null |
 | state | string | not null|
 | country | string | not null|
+|title | string | not null |
+|details | string | not null |
+|aboutThisPace | text | not null |
 | name | string | not null|
 | price | string | not null|
 
