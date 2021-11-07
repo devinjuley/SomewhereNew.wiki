@@ -28,7 +28,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| review |string| not null|
+| review |text| not null|
 | userId |int| not null, foreign key |
 | spotId | int | not null, foreign key |
 
